@@ -20,13 +20,7 @@ import {
   ArrowDown,
 } from "lucide-react";
 
-// Automatically find your profile image
-const images = import.meta.glob(
-  "../assets/images/prince.png",
-  { eager: true, import: "default" }
-);
-
-const profileImage = images["../assets/images/prince.png"];
+import profileImage from "../assets/images/prince.webp";
 
 // Change to true after adding your resume
 const resumeAvailable = false;
