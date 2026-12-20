@@ -35,7 +35,7 @@ export const projects = [
     details:
       "This application helps recruiters manage job openings, upload resumes and compare candidate profiles. It uses TF-IDF and cosine similarity to measure text matching, along with skill and experience matching. The public demo uses fictional candidate data.",
 
-    image: "/images/resume-project.png",
+    image: "/images/resume-project.webp",
 
     icon: FaBrain,
 
@@ -84,7 +84,7 @@ export const projects = [
     details:
       "This platform provides a course catalogue, learner registration, authentication, course enrollment and feedback management. It uses React with TypeScript on the frontend and Node.js, Express and MongoDB on the backend. The public demo simulates account actions in the browser.",
 
-    image: "/images/learning-project.png",
+    image: "/images/learning-project.webp",
 
     icon: FaGraduationCap,
 
@@ -133,7 +133,7 @@ export const projects = [
     details:
       "Wayfinder showcases three destinations including Santorini, Kyoto and Banff. It focuses on responsive layouts, accessible navigation and a clean user experience using HTML and CSS.",
 
-    image: "/images/travel-project.png",
+    image: "/images/travel-project.webp",
 
     icon: FaPlane,
 
@@ -183,7 +183,7 @@ export const projects = [
     details:
       "This research prototype uses EfficientNetB0 for feature extraction from eye images. It compares different biometric transformations and machine learning classifiers using accuracy, precision, recall and F1-score.",
 
-    image: "/images/biometric-project.png",
+    image: "/images/biometric-project.webp",
 
     icon: FaFingerprint,
 

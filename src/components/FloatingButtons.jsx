@@ -64,8 +64,8 @@ const FloatingButtons = () => {
 
   return (
 
-    <div className="fixed bottom-5 right-5
-    md:bottom-8 md:right-8
+    <div className="fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] right-5
+    md:right-8
     z-40 flex flex-col items-center gap-4">
 
       {/* Back to Top Button */}

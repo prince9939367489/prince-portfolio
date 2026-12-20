@@ -4,6 +4,7 @@ import { TypeAnimation } from "react-type-animation";
 
 import {
   FaGithub,
+  FaLinkedin,
   FaReact,
   FaNodeJs,
   FaPython,
@@ -22,8 +23,7 @@ import {
 
 import profileImage from "../assets/images/prince.webp";
 
-// Change to true after adding your resume
-const resumeAvailable = false;
+const resumeAvailable = true;
 
 const technologies = [
   {
@@ -282,6 +282,24 @@ const Hero = () => {
             >
 
               <FaGithub size={25} />
+
+            </motion.a>
+
+            <motion.a
+              href="https://www.linkedin.com/in/prince-kumar-010134251/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn Profile"
+              whileHover={{ y: -5 }}
+              className="p-3 rounded-full
+              bg-white dark:bg-white/5
+              border border-gray-200 dark:border-white/10
+              text-blue-700 dark:text-blue-400
+              hover:text-cyan-500 dark:hover:text-cyan-400
+              shadow-md transition-colors"
+            >
+
+              <FaLinkedin size={25} />
 
             </motion.a>
 
