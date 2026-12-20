@@ -195,12 +195,7 @@ const Hero = () => {
           text-slate-600 dark:text-gray-400
           leading-8 max-w-xl mx-auto lg:mx-0">
 
-            I'm a final-semester Computer Engineering
-            student at Marwadi University with a passion
-            for Full Stack Development, Artificial
-            Intelligence, Machine Learning, Data Science
-            and Data Analytics. I build web applications
-            and explore data to solve practical problems.
+            I’m a freelance full stack developer studying Computer Engineering at Marwadi University in Rajkot, Gujarat. I build React websites, MERN applications and Python tools for data analysis.
 
           </p>
 
@@ -360,6 +355,9 @@ const Hero = () => {
                   <img
                     src={profileImage}
                     alt="Prince Kumar"
+                    fetchPriority="high"
+                    width={768}
+                    height={768}
                     onError={() => setImageError(true)}
                     className="w-full h-full
                     object-cover object-center"

@@ -10,85 +10,25 @@
       content="width=device-width, initial-scale=1.0"
     />
 
-    <!-- Website Title -->
+    <title>Prince Kumar | Full Stack Developer in Rajkot, Gujarat</title>
+    <meta name="description" content="Explore Prince Kumar’s React and MERN websites, Python dashboards and machine learning projects. Available for remote freelance work from Rajkot, Gujarat." />
+    <meta name="author" content="Prince Kumar" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#020617" />
+    <link rel="canonical" href="https://princekumar-tech.netlify.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <title>
-      Prince Kumar | Full Stack Developer & AI/ML Enthusiast
-    </title>
-
-    <!-- SEO Description -->
-
-    <meta
-      name="description"
-      content="Prince Kumar is a Computer Engineering student and freelance developer from India. Explore his projects in MERN Stack development, artificial intelligence, machine learning, data science and analytics."
-    />
-
-    <meta
-      name="author"
-      content="Prince Kumar"
-    />
-
-    <meta
-      name="robots"
-      content="index, follow"
-    />
-
-    <meta
-      name="theme-color"
-      content="#020617"
-    />
-
-    <!-- Favicon -->
-
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="/favicon.svg"
-    />
-
-    <!-- Open Graph -->
-
-    <meta
-      property="og:type"
-      content="website"
-    />
-
-    <meta
-      property="og:title"
-      content="Prince Kumar | Full Stack Developer"
-    />
-
-    <meta
-      property="og:description"
-      content="Explore my web development, AI, machine learning and data analytics projects. Available for freelance and remote opportunities."
-    />
-
-    <meta
-      property="og:site_name"
-      content="Prince Kumar Portfolio"
-    />
-
-    <meta
-      property="og:image:alt"
-      content="Prince Kumar Developer Portfolio"
-    />
-
-    <!-- Twitter / X Preview -->
-
-    <meta
-      name="twitter:card"
-      content="summary_large_image"
-    />
-
-    <meta
-      name="twitter:title"
-      content="Prince Kumar | Developer Portfolio"
-    />
-
-    <meta
-      name="twitter:description"
-      content="Full Stack Development, AI, Machine Learning, Data Science and Analytics."
-    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Prince Kumar Portfolio" />
+    <meta property="og:url" content="https://princekumar-tech.netlify.app/" />
+    <meta property="og:title" content="Prince Kumar | Full Stack Developer in Rajkot, Gujarat" />
+    <meta property="og:description" content="Explore Prince Kumar’s React and MERN websites, Python dashboards and machine learning projects. Available for remote freelance work from Rajkot, Gujarat." />
+    <meta property="og:image" content="https://princekumar-tech.netlify.app/prince-kumar.webp" />
+    <meta property="og:image:alt" content="Portrait of Prince Kumar" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Prince Kumar | Full Stack Developer in Rajkot, Gujarat" />
+    <meta name="twitter:description" content="Explore Prince Kumar’s React and MERN websites, Python dashboards and machine learning projects. Available for remote freelance work from Rajkot, Gujarat." />
+    <meta name="twitter:image" content="https://princekumar-tech.netlify.app/prince-kumar.webp" />
 
     <!-- Google Fonts -->
 
@@ -111,32 +51,54 @@
     <!-- Personal Structured Data -->
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Prince Kumar",
-        "jobTitle": "Freelance Web Developer",
-        "affiliation": {
-          "@type": "CollegeOrUniversity",
-          "name": "Marwadi University"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "IN"
-        },
-        "sameAs": [
-          "https://github.com/prince9939367489"
-        ],
-        "knowsAbout": [
-          "Web Development",
-          "MERN Stack",
-          "Python",
-          "Machine Learning",
-          "Artificial Intelligence",
-          "Data Science",
-          "Data Analytics"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://princekumar-tech.netlify.app/#website",
+      "url": "https://princekumar-tech.netlify.app/",
+      "name": "Prince Kumar Portfolio",
+      "alternateName": "Prince.dev"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://princekumar-tech.netlify.app/#profile",
+      "url": "https://princekumar-tech.netlify.app/",
+      "name": "Prince Kumar | Full Stack Developer in Rajkot, Gujarat",
+      "description": "Explore Prince Kumar’s React and MERN websites, Python dashboards and machine learning projects. Available for remote freelance work from Rajkot, Gujarat.",
+      "isPartOf": {
+        "@id": "https://princekumar-tech.netlify.app/#website"
+      },
+      "mainEntity": {
+        "@id": "https://princekumar-tech.netlify.app/#prince-kumar"
       }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://princekumar-tech.netlify.app/#prince-kumar",
+      "name": "Prince Kumar",
+      "url": "https://princekumar-tech.netlify.app/",
+      "image": "https://princekumar-tech.netlify.app/prince-kumar.webp",
+      "jobTitle": "Freelance Full Stack Developer",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Marwadi University"
+      },
+      "sameAs": [
+        "https://github.com/prince9939367489",
+        "https://www.linkedin.com/in/prince-kumar-010134251/"
+      ],
+      "knowsAbout": [
+        "React",
+        "MERN Stack",
+        "Python",
+        "Machine Learning",
+        "Data Analytics"
+      ]
+    }
+  ]
+}
     </script>
 
     <!-- Initialize Theme -->
@@ -157,7 +119,21 @@
 
   <body>
 
-    <div id="root"></div>
+    <div id="root">
+      <!-- Readable portfolio while React loads or if JavaScript is unavailable. -->
+      <main style="background:#020617;color:#f8fafc;min-height:100vh;padding:12vh 8vw;font:18px/1.65 system-ui">
+        <h1 style="font-size:clamp(36px,6vw,78px);font-weight:700">Prince Kumar</h1>
+        <p style="max-width:640px">I’m a freelance full stack developer studying Computer Engineering at Marwadi University in Rajkot, Gujarat. I build React websites, MERN applications and Python tools for data analysis.</p>
+        <h2 style="margin-top:2rem;font-size:24px">Selected projects</h2>
+        <ul style="color:#67e8f9;text-decoration:underline">
+          <li><a href="https://github.com/prince9939367489/E-content-Learing">E-learning platform with React and Express</a></li>
+          <li><a href="https://github.com/prince9939367489/Travelwebsite">Wayfinder travel website</a></li>
+          <li><a href="https://github.com/prince9939367489/resume-screening-system">Resume screening dashboard with FastAPI</a></li>
+          <li><a href="https://github.com/prince9939367489/Diffusion-Model-Based-Cancelable-Biometric-Templates">Biometric classification benchmark</a></li>
+        </ul>
+        <p style="margin-top:2rem"><a href="https://www.linkedin.com/in/prince-kumar-010134251/">LinkedIn</a> · <a href="https://github.com/prince9939367489">GitHub</a> · <a href="/Prince_Kumar_Resume.pdf">Download CV</a></p>
+      </main>
+    </div>
 
     <script
       type="module"
